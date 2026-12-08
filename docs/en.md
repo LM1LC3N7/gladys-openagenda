@@ -10,6 +10,8 @@ exhibitions, shows, events of your town…) become Gladys calendars: calendar vi
 "An event is coming" scene trigger, calendar scene actions and the assistant, like
 a CalDAV calendar.
 
+OpenAgenda and its logo are trademarks of OpenAgenda SAS. This integration is unofficial and is not affiliated with, endorsed or sponsored by OpenAgenda SAS.
+
 ## What you need
 
 - A free OpenAgenda account and its **public key** (`oa_pk_…`), in

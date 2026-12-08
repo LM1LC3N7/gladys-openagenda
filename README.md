@@ -22,6 +22,8 @@ one per agenda and per user who follows it.
 
 Guides: [English](docs/en.md) · [Français](docs/fr.md).
 
+OpenAgenda and its logo are trademarks of OpenAgenda SAS. This integration is unofficial and is not affiliated with, endorsed or sponsored by OpenAgenda SAS.
+
 ## Development
 
 ```bash

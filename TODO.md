@@ -33,6 +33,8 @@
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): logo NOT used: the terms of use (https://doc.openagenda.com/fr/article/conditions-generales-dutilisation-xq325m, section Propriété intellectuelle générale) list the marques, logos and signes distinctifs as exclusive property of OpenAgenda SAS with no licence granted; OpenAgenda SAS read in the same page.
+
 - Version 0.1.0 set by hand (package.json, lock, manifest, docker_image).
 - `type: calendar`, `gladys_version: ">=5.3.0"`: `countries` (Louis,
   2026-11-12) needs 5.3.0; the calendar type 5.2.0.

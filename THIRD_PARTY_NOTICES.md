@@ -29,3 +29,7 @@ out.
 ## Runtime dependency
 
 - `@gladysassistant/integration-sdk` (Apache-2.0), the Gladys SDK.
+
+## Trademarks
+
+OpenAgenda and its logo are trademarks of OpenAgenda SAS. This integration is unofficial and is not affiliated with, endorsed or sponsored by OpenAgenda SAS.

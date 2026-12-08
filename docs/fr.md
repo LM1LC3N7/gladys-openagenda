@@ -10,6 +10,8 @@ expositions, spectacles, animations de votre ville…) deviennent des calendrier
 Gladys : vue Calendrier, déclencheur de scène « Un événement arrive », actions de
 scène et assistant, comme un calendrier CalDAV.
 
+OpenAgenda et son logo sont des marques d'OpenAgenda SAS. Cette intégration est non officielle, sans lien avec OpenAgenda SAS ni approuvée par OpenAgenda SAS.
+
 ## Ce qu’il faut
 
 - Un compte OpenAgenda gratuit et sa **clé publique** (`oa_pk_…`), dans

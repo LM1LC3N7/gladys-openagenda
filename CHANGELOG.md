@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for OpenAgenda (no logo: the terms of use grant no licence on its marks and logos)
+
 ## [0.1.2] - 2026-12-03
 
 ### Security
